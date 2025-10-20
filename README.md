@@ -1,2 +1,2 @@
 # MLmathprac
-Machine Learning Math practice + basics keras/tensorflow/pytorch when I get there. pybasics/networking/OS review Calc 1 /Lin alg -> beginning probability/stats -> calc 2/3(gradients etc) -> learning optimization, stats, neural networks, into ML model work/deployment. 
+Machine Learning Math, probably will make calcs for each math topic when time allows to affirm understanding. pybasics/networking/OS review Calc 1 /Lin alg done -> calc 2/3(gradients etc) -> beginning calc based probability/stats -> learning optimization, stats, neural networks, into ML model work/deployment start
